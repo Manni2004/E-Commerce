@@ -1,5 +1,6 @@
 import React from "react";
 import "./Home.css";
+import img from "../assets/men.jpg";
 import { NavLink } from "react-router-dom";
 
 const Home = () => {
