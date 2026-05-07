@@ -1,6 +1,8 @@
 import React from "react";
 import "./Home.css";
-import img from "../assets/men.jpg";
+import menImg from "../assets/men.jpg";
+import womenImg from "../assets/women.jpg";
+import kidImg from "../assets/kid.jpg";
 import { NavLink } from "react-router-dom";
 
 const Home = () => {
@@ -27,13 +29,13 @@ const Home = () => {
 
         <div className="hero-right">
           <div className="img-tile tall">
-            <img src="/src/assets/men.jpg" alt="Men" />
+          <img src={menImg} alt="Men" />
           </div>
           <div className="img-tile short">
-            <img src="/src/assets/women.jpg" alt="Women" />
+            <img src={womenImg} alt="Women" />
           </div>
           <div className="img-tile short2">
-            <img src="/src/assets/kid.jpg" alt="Kids" />
+            <img src={kidImg} alt="Kids" />
           </div>
         </div>
       </section>
