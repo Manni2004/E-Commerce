@@ -77,7 +77,7 @@ const Home = () => {
           </div>
           <div className="cat-card">
             <div className="cat-bg kids-bg">
-              <img src="/src/assets/kid.jpg" alt="Kids" />
+              <img src="/src/src/assets/men.svg" alt="Kids" />
             </div>
             <div className="cat-info"><h3>Kids</h3><NavLink to="/product">View All →</NavLink></div>
           </div>

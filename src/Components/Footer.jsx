@@ -9,28 +9,28 @@ const Footer = () => {
   const paymentMethods = ["Visa", "Mastercard", "UPI", "PayTM"];
 
   const socials = [
-    { label: "Twitter", icon: "𝕏" },
-    { label: "LinkedIn", icon: "in" },
-    { label: "Facebook", icon: "f" },
-    { label: "YouTube", icon: "▶" },
-    { label: "Instagram", icon: "◉" },
+    { label: "Twitter", icon: "𝕏", href: "https://twitter.com" },
+    { label: "LinkedIn", icon: "in", href: "https://www.linkedin.com/in/manni-kumar-7349133bb/" },
+    { label: "Facebook", icon: "f", href: "https://www.facebook.com" },
+    { label: "YouTube", icon: "▶", href: "https://www.youtube.com" },
+    { label: "Instagram", icon: "◉", href: "https://www.instagram.com/_mannisingh__/" },
   ];
 
   const companyLinks = [
     { label: "About Us", to: "/about" },
-    { label: "Careers", href: "#" },
+    { label: "Careers", href: "/product" },
     { label: "Contact", to: "/contact" },
-    { label: "Blog", href: "#" },
+    { label: "Blog", href: "/product" },
   ];
 
   return (
     <footer className="footer">
-      {/* MAIN GRID */}
+
       <div className="footer-grid">
-        {/* Brand */}
+
         <div>
           <div className="brand-logo">
-            Shop<span>.</span>co
+            Elite<span>.</span>Threads
           </div>
           <p className="brand-desc">
             Your one-stop destination for the latest fashion. Premium quality,
@@ -40,7 +40,8 @@ const Footer = () => {
             {socials.map((s) => (
               <a
                 key={s.label}
-                href="#"
+                 target="_blank" 
+                href={s.href}
                 aria-label={s.label}
                 style={{ fontWeight: s.label === "LinkedIn" ? 500 : 400 }}
               >

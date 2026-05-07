@@ -87,8 +87,8 @@ const Product = () => {
               )}
 
               {/* Image */}
-              <div className="img-box">
-                <img src={item.image} alt={item.title} />
+              <div className="img-box ">
+                <img  className="h-32" src={item.image} alt={item.title} />
               </div>
 
               {/* Body */}

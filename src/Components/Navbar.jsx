@@ -7,21 +7,20 @@ const Navbar = () => {
   return (
     <div className="nav-wrapper">
 
-      {/* TOP BAR */}
       <div className="top-navbar">
 
-        {/* Logo */}
+
         <div className="logo">
-          Shop<span>.</span>co
+  Elite<span>.</span>Threads
         </div>
 
-        {/* Search */}
+
         <div className="search-box">
           <input type="text" placeholder="Search products..." />
           <FaSearch className="search-icon" />
         </div>
 
-        {/* Icons */}
+
         <div className="nav-icons">
           <div className="icon-btn cart">
             <FaShoppingCart />

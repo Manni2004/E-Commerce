@@ -9,15 +9,15 @@ const Contact = () => {
 
     {/* LEFT INFO */}
     <div className="contact-left">
-      <h1>Contact Us</h1>
+      <h1 >Contact Us</h1>
       <p>
         Have any questions or need help? Feel free to reach out to us.
         We’d love to hear from you!
       </p>
 
       <div className="contact-info">
-        <p>📍 Delhi, India</p>
-        <p>📧 support@yourstore.com</p>
+        <p> Delhi, India</p>
+        <p>📧 support@Shop.co</p>
         <p>📞 +91 98765 43210</p>
       </div>
     </div>
