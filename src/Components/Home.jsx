@@ -68,19 +68,19 @@ const Home = () => {
         <div className="cat-grid">
           <div className="cat-card big">
             <div className="cat-bg men-bg">
-              <img src="/src/assets/men.jpg" alt="Men" />
+           <img src={menImg} alt="Men" />
             </div>
             <div className="cat-info"><h3>Men</h3><NavLink to="/product">View All →</NavLink></div>
           </div>
           <div className="cat-card">
             <div className="cat-bg women-bg">
-              <img src="/src/assets/women.jpg" alt="Women" />
+              <img src={womenImg} alt="Women" />
             </div>
             <div className="cat-info"><h3>Women</h3><NavLink to="/product">View All →</NavLink></div>
           </div>
           <div className="cat-card">
             <div className="cat-bg kids-bg">
-              <img src="/src/src/assets/men.svg" alt="Kids" />
+              <img src={kidImg} alt="Kids" />
             </div>
             <div className="cat-info"><h3>Kids</h3><NavLink to="/product">View All →</NavLink></div>
           </div>
