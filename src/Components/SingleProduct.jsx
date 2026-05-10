@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import "./SingleProduct.css";
 
+
 const SingleProduct = () => {
   const { id } = useParams();
   const [product, setProduct] = useState(null);

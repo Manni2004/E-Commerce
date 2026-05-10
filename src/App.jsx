@@ -8,6 +8,7 @@ import Product from './Components/Product'
 import Contact from './Components/Contact'
 import Footer from './Components/Footer'
 import SingleProduct from './Components/SingleProduct'
+import Cart from './Components/Cart'
 
 
 function App() {
@@ -23,6 +24,7 @@ function App() {
         <Route path="/Contact" element={<Contact/>} />
         <Route path="/Product" element={<Product/>} />
         <Route path="/Product/:id" element={<SingleProduct/>} />
+        <Route path="/Cart" element={<Cart />} />
       </Routes>
       <Footer/>
     </div>

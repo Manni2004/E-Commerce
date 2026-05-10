@@ -24,7 +24,7 @@ const Navbar = () => {
         <div className="nav-icons">
           <div className="icon-btn cart">
             <FaShoppingCart />
-            <span>Cart</span>
+            <span><NavLink to="/cart">Cart</NavLink></span>
             <span className="cart-count">3</span>
           </div>
           <div className="icon-btn">
