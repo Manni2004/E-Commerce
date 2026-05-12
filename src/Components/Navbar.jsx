@@ -29,7 +29,7 @@ const Navbar = () => {
           </div>
           <div className="icon-btn">
             <FaUser />
-            <span>Login</span>
+            <span><NavLink to="/login">Login</NavLink></span>
           </div>
         </div>
 

@@ -97,7 +97,7 @@ const Footer = () => {
 
       {/* BOTTOM BAR */}
       <div className="footer-bottom">
-        <p className="footer-copy">© 2025 Shop.co — All rights reserved.</p>
+        <p className="footer-copy">© 2025 Elite.Threads — All rights reserved.</p>
         <div className="payment-badges">
           {paymentMethods.map((method) => (
             <span key={method} className="pay-chip">
@@ -107,7 +107,7 @@ const Footer = () => {
         </div>
         <div className="bottom-links">
           {bottomLinks.map((item) => (
-            <a key={item} href="#">
+            <a key={item} href="/Login">
               {item}
             </a>
           ))}
