@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import './App.css'
 import Navbar from './Components/Navbar'
 import { Route, Routes } from 'react-router'
 import Home from './Components/Home'
@@ -20,7 +19,7 @@ function App() {
       <Navbar/>
       <Routes>
         <Route index element={<Home />} />
-        <Route path="/Home" element={<Home/>} />
+        {/* <Route path="/Home" element={<Home/>} /> */}
         <Route path="/About" element={<About/>} />
         <Route path="/Contact" element={<Contact/>} />
         <Route path="/Product" element={<Product/>} />

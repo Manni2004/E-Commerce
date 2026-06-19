@@ -12,7 +12,7 @@ const Home = () => {
       <section className="hero">
         <div className="hero-left">
           <div className="hero-badge">
-            <span className="badge-dot"></span> New collection 2025
+            <span className="badge-dot"></span> New collection 2026
           </div>
           <h1>Fashion that <em>defines</em> your story</h1>
           <p>Discover curated collections for every style. From everyday essentials to statement pieces — all in one place.</p>

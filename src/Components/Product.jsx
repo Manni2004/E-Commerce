@@ -47,6 +47,22 @@ const Product = () => {
     { label: "Women", value: "women's clothing" },
   ];
 
+  const handleAddToCart = (e, item) => {
+    e.stopPropagation(); // card click se bachao
+
+    const existing = JSON.parse(localStorage.getItem("cart")) || [];
+
+    const found = existing.find((p) => p.id === item.id);
+    if (found) {
+      // already hai toh quantity badha do
+      found.quantity += 1;
+    } else {
+      existing.push({ ...item, quantity: 1 });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(existing));
+  };
+
   return (
     <div className="wrap">
       {/* TOP BAR */}
@@ -87,8 +103,8 @@ const Product = () => {
               )}
 
               {/* Image */}
-              <div className="img-box ">
-                <img  className="h-32" src={item.image} alt={item.title} />
+              <div className="img-box">
+                <img className="h-32" src={item.image} alt={item.title} />
               </div>
 
               {/* Body */}
@@ -103,7 +119,7 @@ const Product = () => {
                 </div>
                 <button
                   className="cart-btn"
-                  onClick={(e) => e.stopPropagation()}
+                  onClick={(e) => handleAddToCart(e, item)} // ← yahan change karo
                 >
                   Add to cart
                 </button>

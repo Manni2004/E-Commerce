@@ -1,15 +1,18 @@
 import React from 'react'
-
+import './Login.css'
 const Login = () => {
   return (
-    <div>
-      <h1>Login Page</h1>
-      <p>This is a placeholder for the login page.</p>
-
-
-
-
+    <>
+         <h1>Login Page</h1>
+      <div className='login'>
+    <label htmlFor="username">Username:</label>
+    <input type="text" id="username" />
+    <label htmlFor="password">Password:</label>
+    <input type="password" id="password" />
+    <button className='color-btn'>Login</button>
     </div>
+
+    </>
   )
 }
 

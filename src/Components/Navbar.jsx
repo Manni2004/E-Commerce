@@ -24,12 +24,12 @@ const Navbar = () => {
         <div className="nav-icons">
           <div className="icon-btn cart">
             <FaShoppingCart />
-            <span><NavLink to="/cart">Cart</NavLink></span>
+           <NavLink to="/Cart" ><span>Cart</span></NavLink>
             <span className="cart-count">3</span>
           </div>
           <div className="icon-btn">
             <FaUser />
-            <span><NavLink to="/login">Login</NavLink></span>
+           <NavLink to="/login"><span>Login</span></NavLink>
           </div>
         </div>
 
