@@ -44,7 +44,7 @@ const Cart = () => {
 
       <div className="cart-header">
         <h2 className="cart-title">Shopping cart</h2>
-        <span className="cart-count">{totalCount} item{totalCount !== 1 ? "s" : ""}</span>
+        <span className="cart-count"> item{totalCount !== 1 ? "s" : ""}</span>
       </div>
 
       <div className="cart-items">
