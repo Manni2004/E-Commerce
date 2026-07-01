@@ -243,6 +243,14 @@
   gap: 8px;
 }
 
+.logo {
+  font-size: 20px;
+  font-weight: 500;
+  color: #111;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+}
+
 .btn-social {
   flex: 1;
   height: 38px;

@@ -5,12 +5,11 @@ import "./Login.css";
 const Login = () => {
   return (
     <div className="login-page">
-      {/* LEFT PANEL */}
       <div className="login-left">
         <div className="login-brand">
-          <div className="login-brand-icon">🛍</div>
-          <h2>ShopNova</h2>
-          <p>Fashion that defines your story</p>
+    <div className="brand-logo">
+            Elite<span>.</span>Threads
+          </div>
 
           <div className="login-badge">
             <span className="badge-dot"></span> New collection 2026

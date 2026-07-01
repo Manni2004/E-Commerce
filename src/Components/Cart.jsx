@@ -88,7 +88,7 @@ const Cart = () => {
           <span>Total</span>
           <span>${subtotal.toFixed(2)}</span>
         </div>
-        <button className="checkout-btn">🔒 Proceed to checkout</button>
+        <button className="checkout-btn"> Proceed to checkout</button>
         <button className="continue-btn" onClick={() => window.history.back()}>← Continue Shopping</button>
       </div>
 
